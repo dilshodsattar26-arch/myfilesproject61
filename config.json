@@ -1,0 +1,8 @@
+{
+    "name": "apicontroller-service",
+    "version": "1.0.61",
+    "private": false,
+    "environment": "production",
+    "build_id": 337,
+    "allow_public_access": true
+}
